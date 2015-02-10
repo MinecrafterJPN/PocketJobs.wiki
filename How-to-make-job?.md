@@ -11,8 +11,9 @@
  - ID: <ID>
    meta: <meta>
    amount: <amount>
-
 ```  
+
+<type> is "break" or "place".
 
 For example, "simplefarmer"
 
